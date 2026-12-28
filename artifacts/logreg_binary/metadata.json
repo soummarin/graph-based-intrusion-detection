@@ -1,0 +1,45 @@
+{
+  "kind": "logreg",
+  "task": "binary",
+  "classes": [
+    "Benign",
+    "Malicious"
+  ],
+  "threshold": 0.7702465057373047,
+  "calibration": {
+    "method": "platt",
+    "a": 0.8959669369123977,
+    "b": 0.10469273720358405
+  },
+  "protocol": "temporal",
+  "seed": 0,
+  "dataset_sha256": "896291c3f3492f01da62891d61df5f129b2ff4bcd96a52cc9bba2522b8a3f0b0",
+  "trained_at": "2026-12-23T21:51:31",
+  "params": {
+    "C": 1.0,
+    "max_iter": 300
+  },
+  "metrics": {
+    "n": 124553,
+    "positives": 10825,
+    "threshold": 0.7702465057373047,
+    "accuracy": 0.9974468700071456,
+    "precision": 0.986750671731678,
+    "recall": 0.9838337182448037,
+    "macro_f1": 0.9919460800745632,
+    "weighted_f1": 0.9974451599446998,
+    "roc_auc": 0.997788218167475,
+    "pr_auc": 0.9884105494055156,
+    "fpr": 0.0012573860438942037,
+    "fnr": 0.016166281755196306,
+    "brier": 0.003194629554102611,
+    "ece": 0.004368477433013781,
+    "recall_at_fpr_0.1%": 0.9570438799076213
+  },
+  "n_train": 374744,
+  "model_file": "model.skops",
+  "sha256": {
+    "model.skops": "38381da1f77a16c6ef70d9ba3f26974426704e88b413586f566372f8d008cfc8",
+    "preprocessor.json": "6ef0c8b252842316a08bf100fccf176e4dcdfd2d34e114cc06874cdf16ab72d4"
+  }
+}

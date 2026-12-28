@@ -1,0 +1,48 @@
+{
+  "kind": "random_forest",
+  "task": "multiclass",
+  "classes": [
+    "Benign",
+    "DoS/DDoS",
+    "Port Scan",
+    "Web Attack"
+  ],
+  "threshold": 0.4773004120252687,
+  "calibration": {
+    "method": "platt",
+    "a": 0.9427433555728242,
+    "b": 0.3153597879546752
+  },
+  "protocol": "temporal",
+  "seed": 0,
+  "dataset_sha256": "896291c3f3492f01da62891d61df5f129b2ff4bcd96a52cc9bba2522b8a3f0b0",
+  "trained_at": "2026-12-23T22:33:29",
+  "params": {
+    "n_estimators": 100,
+    "max_depth": 18,
+    "min_samples_leaf": 2
+  },
+  "metrics": {
+    "n": 124553,
+    "positives": 10825,
+    "threshold": 0.4773004120252687,
+    "accuracy": 0.9987796359782583,
+    "precision": 0.996095565678163,
+    "recall": 0.9898383371824481,
+    "macro_f1": 0.9961445162415996,
+    "weighted_f1": 0.9987778957976046,
+    "roc_auc": 0.9986190823110545,
+    "pr_auc": 0.9974478383718942,
+    "fpr": 0.0003693021947101857,
+    "fnr": 0.010161662817551964,
+    "brier": 0.000904995249600188,
+    "ece": 0.0009193754006301087,
+    "recall_at_fpr_0.1%": 0.9927020785219399
+  },
+  "n_train": 374744,
+  "model_file": "model.skops",
+  "sha256": {
+    "model.skops": "e4bbb88c9b70d182d066f6b6e1b2da93ceefb81a15015b22636aa9a970f61778",
+    "preprocessor.json": "6ef0c8b252842316a08bf100fccf176e4dcdfd2d34e114cc06874cdf16ab72d4"
+  }
+}

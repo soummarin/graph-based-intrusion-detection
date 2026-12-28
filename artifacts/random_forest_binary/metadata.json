@@ -1,0 +1,46 @@
+{
+  "kind": "random_forest",
+  "task": "binary",
+  "classes": [
+    "Benign",
+    "Malicious"
+  ],
+  "threshold": 0.21266223010943502,
+  "calibration": {
+    "method": "platt",
+    "a": 1.5706607998996873,
+    "b": 2.329895921532199
+  },
+  "protocol": "temporal",
+  "seed": 0,
+  "dataset_sha256": "896291c3f3492f01da62891d61df5f129b2ff4bcd96a52cc9bba2522b8a3f0b0",
+  "trained_at": "2026-12-23T21:52:02",
+  "params": {
+    "n_estimators": 100,
+    "max_depth": 18,
+    "min_samples_leaf": 2
+  },
+  "metrics": {
+    "n": 124553,
+    "positives": 10825,
+    "threshold": 0.21266223010943502,
+    "accuracy": 0.998570889500855,
+    "precision": 0.9906903862107107,
+    "recall": 0.9928868360277137,
+    "macro_f1": 0.9955023717588551,
+    "weighted_f1": 0.9985716053362133,
+    "roc_auc": 0.9988888914159761,
+    "pr_auc": 0.9977725775081754,
+    "fpr": 0.000888083849184018,
+    "fnr": 0.007113163972286374,
+    "brier": 0.0009477290001210805,
+    "ece": 0.0012614081312597811,
+    "recall_at_fpr_0.1%": 0.9934411085450346
+  },
+  "n_train": 374744,
+  "model_file": "model.skops",
+  "sha256": {
+    "model.skops": "4a67cf770742a5c9e6bb0e2521505f594d7be8e0a9110899c0a969ab75518a76",
+    "preprocessor.json": "6ef0c8b252842316a08bf100fccf176e4dcdfd2d34e114cc06874cdf16ab72d4"
+  }
+}

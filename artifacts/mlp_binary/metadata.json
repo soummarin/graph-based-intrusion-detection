@@ -1,0 +1,62 @@
+{
+  "kind": "mlp",
+  "task": "binary",
+  "classes": [
+    "Benign",
+    "Malicious"
+  ],
+  "threshold": 0.668676644393204,
+  "calibration": {
+    "method": "platt",
+    "a": 0.7448735370689475,
+    "b": 0.2741708982545336
+  },
+  "protocol": "temporal",
+  "seed": 0,
+  "dataset_sha256": "896291c3f3492f01da62891d61df5f129b2ff4bcd96a52cc9bba2522b8a3f0b0",
+  "trained_at": "2026-12-23T21:52:38",
+  "params": {
+    "hidden": [
+      128,
+      64
+    ],
+    "dropout": 0.2,
+    "lr": 0.002,
+    "weight_decay": 0.0001,
+    "batch_size": 4096,
+    "epochs": 25,
+    "patience": 5
+  },
+  "metrics": {
+    "n": 124553,
+    "positives": 10825,
+    "threshold": 0.668676644393204,
+    "accuracy": 0.9988759805062905,
+    "precision": 0.9965610186820336,
+    "recall": 0.9904849884526559,
+    "macro_f1": 0.9964491943753511,
+    "weighted_f1": 0.9988744250101251,
+    "roc_auc": 0.9976446066040151,
+    "pr_auc": 0.9965859598645302,
+    "fpr": 0.0003253376477208779,
+    "fnr": 0.009515011547344111,
+    "brier": 0.0011494760227345473,
+    "ece": 0.000950325733826719,
+    "recall_at_fpr_0.1%": 0.9906697459584296
+  },
+  "n_train": 374744,
+  "hparams": {
+    "dim_in": 50,
+    "classes": 1,
+    "hidden": [
+      128,
+      64
+    ],
+    "dropout": 0.2
+  },
+  "model_file": "model.safetensors",
+  "sha256": {
+    "model.safetensors": "f4f27ae2edd8bd566c939d71654a9f9e9463a30ad96efb9f426fbc1e5c614fea",
+    "preprocessor.json": "6ef0c8b252842316a08bf100fccf176e4dcdfd2d34e114cc06874cdf16ab72d4"
+  }
+}

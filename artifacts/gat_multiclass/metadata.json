@@ -1,0 +1,67 @@
+{
+  "kind": "gat",
+  "task": "multiclass",
+  "classes": [
+    "Benign",
+    "DoS/DDoS",
+    "Port Scan",
+    "Web Attack"
+  ],
+  "threshold": 0.8443075828116273,
+  "calibration": {
+    "method": "platt",
+    "a": 0.7477000644469447,
+    "b": 0.27919815015165195
+  },
+  "protocol": "temporal",
+  "seed": 0,
+  "dataset_sha256": "896291c3f3492f01da62891d61df5f129b2ff4bcd96a52cc9bba2522b8a3f0b0",
+  "trained_at": "2026-12-23T22:36:15",
+  "params": {
+    "hidden": 64,
+    "layers": 2,
+    "heads": 4,
+    "dropout": 0.2,
+    "lr": 0.003,
+    "weight_decay": 0.0001,
+    "epochs": 25,
+    "patience": 5,
+    "windows_per_batch": 8,
+    "max_edges_per_window": 4000,
+    "fanout": 64
+  },
+  "metrics": {
+    "n": 124553,
+    "positives": 10825,
+    "threshold": 0.8443075828116273,
+    "accuracy": 0.9995263060705082,
+    "precision": 1.0,
+    "recall": 0.9945496535796767,
+    "macro_f1": 0.9985040281828688,
+    "weighted_f1": 0.9995257202777363,
+    "roc_auc": 0.9999958102700532,
+    "pr_auc": 0.9999577533217859,
+    "fpr": 0.0,
+    "fnr": 0.005450346420323326,
+    "brier": 0.0002593156100204453,
+    "ece": 0.0002027972654530827,
+    "recall_at_fpr_0.1%": 0.9988914549653579
+  },
+  "n_train": 374744,
+  "hparams": {
+    "kind": "gat",
+    "node_dim": 17,
+    "edge_dim": 50,
+    "classes": 4,
+    "hidden": 64,
+    "layers": 2,
+    "heads": 4,
+    "dropout": 0.2,
+    "fanout": null
+  },
+  "model_file": "model.safetensors",
+  "sha256": {
+    "model.safetensors": "f09fca8fde84a94c81a83d29663db060854f211e74da1895df2750437012cdbe",
+    "preprocessor.json": "6ef0c8b252842316a08bf100fccf176e4dcdfd2d34e114cc06874cdf16ab72d4"
+  }
+}

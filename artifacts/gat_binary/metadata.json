@@ -1,0 +1,65 @@
+{
+  "kind": "gat",
+  "task": "binary",
+  "classes": [
+    "Benign",
+    "Malicious"
+  ],
+  "threshold": 0.7514903784319347,
+  "calibration": {
+    "method": "platt",
+    "a": 0.9143254041052185,
+    "b": 0.41690354037214317
+  },
+  "protocol": "temporal",
+  "seed": 0,
+  "dataset_sha256": "896291c3f3492f01da62891d61df5f129b2ff4bcd96a52cc9bba2522b8a3f0b0",
+  "trained_at": "2026-12-23T21:54:26",
+  "params": {
+    "hidden": 64,
+    "layers": 2,
+    "heads": 4,
+    "dropout": 0.2,
+    "lr": 0.003,
+    "weight_decay": 0.0001,
+    "epochs": 25,
+    "patience": 5,
+    "windows_per_batch": 8,
+    "max_edges_per_window": 4000,
+    "fanout": 64
+  },
+  "metrics": {
+    "n": 124553,
+    "positives": 10825,
+    "threshold": 0.7514903784319347,
+    "accuracy": 0.9997671673905888,
+    "precision": 1.0,
+    "recall": 0.9973210161662818,
+    "macro_f1": 0.9992656152525725,
+    "weighted_f1": 0.9997670260835899,
+    "roc_auc": 0.9999904110581579,
+    "pr_auc": 0.9999064400743031,
+    "fpr": 0.0,
+    "fnr": 0.002678983833718245,
+    "brier": 0.00019581947632064625,
+    "ece": 0.00021743802635870295,
+    "recall_at_fpr_0.1%": 0.9985219399538107
+  },
+  "n_train": 374744,
+  "hparams": {
+    "kind": "gat",
+    "node_dim": 17,
+    "edge_dim": 50,
+    "classes": 1,
+    "hidden": 64,
+    "layers": 2,
+    "heads": 4,
+    "dropout": 0.2,
+    "fanout": null
+  },
+  "model_file": "model.safetensors",
+  "sha256": {
+    "model.safetensors": "756fdcce9c530c0afe455657111152bee3d4b15df2ef3ace4b932583121d6aab",
+    "preprocessor.json": "6ef0c8b252842316a08bf100fccf176e4dcdfd2d34e114cc06874cdf16ab72d4"
+  }
+}

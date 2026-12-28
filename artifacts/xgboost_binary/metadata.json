@@ -1,0 +1,49 @@
+{
+  "kind": "xgboost",
+  "task": "binary",
+  "classes": [
+    "Benign",
+    "Malicious"
+  ],
+  "threshold": 0.1256304383277893,
+  "calibration": {
+    "method": "platt",
+    "a": 1.0057370964926322,
+    "b": 2.4353588150638954
+  },
+  "protocol": "temporal",
+  "seed": 0,
+  "dataset_sha256": "896291c3f3492f01da62891d61df5f129b2ff4bcd96a52cc9bba2522b8a3f0b0",
+  "trained_at": "2026-12-23T21:52:13",
+  "params": {
+    "n_estimators": 300,
+    "max_depth": 7,
+    "learning_rate": 0.1,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "early_stopping_rounds": 25
+  },
+  "metrics": {
+    "n": 124553,
+    "positives": 10825,
+    "threshold": 0.1256304383277893,
+    "accuracy": 0.9991409279583792,
+    "precision": 0.9971243042671614,
+    "recall": 0.9929792147806005,
+    "macro_f1": 0.9972885575593182,
+    "weighted_f1": 0.9991401182615618,
+    "roc_auc": 0.9994443514837394,
+    "pr_auc": 0.9981306817317088,
+    "fpr": 0.0002725801913337085,
+    "fnr": 0.007020785219399538,
+    "brier": 0.0007491925851792601,
+    "ece": 0.0006592582586468149,
+    "recall_at_fpr_0.1%": 0.9953810623556582
+  },
+  "n_train": 374744,
+  "model_file": "model.ubj",
+  "sha256": {
+    "model.ubj": "84f65d9d4863102341680ed75d7c7c006913243d3b57b1353b15ee223163645c",
+    "preprocessor.json": "6ef0c8b252842316a08bf100fccf176e4dcdfd2d34e114cc06874cdf16ab72d4"
+  }
+}

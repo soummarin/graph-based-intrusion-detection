@@ -1,0 +1,51 @@
+{
+  "kind": "xgboost_graph",
+  "task": "multiclass",
+  "classes": [
+    "Benign",
+    "DoS/DDoS",
+    "Port Scan",
+    "Web Attack"
+  ],
+  "threshold": 0.11228975653648376,
+  "calibration": {
+    "method": "platt",
+    "a": 1.6579486300062563,
+    "b": 2.7067658207591716
+  },
+  "protocol": "temporal",
+  "seed": 0,
+  "dataset_sha256": "896291c3f3492f01da62891d61df5f129b2ff4bcd96a52cc9bba2522b8a3f0b0",
+  "trained_at": "2026-12-23T22:34:46",
+  "params": {
+    "n_estimators": 300,
+    "max_depth": 7,
+    "learning_rate": 0.1,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "early_stopping_rounds": 25
+  },
+  "metrics": {
+    "n": 124553,
+    "positives": 10825,
+    "threshold": 0.11228975653648376,
+    "accuracy": 0.99975110996925,
+    "precision": 0.9990752727945256,
+    "recall": 0.9980600461893765,
+    "macro_f1": 0.9992155589731118,
+    "weighted_f1": 0.9997510527266886,
+    "roc_auc": 0.9999985980081644,
+    "pr_auc": 0.9999854895055076,
+    "fpr": 8.792909397861564e-05,
+    "fnr": 0.0019399538106235567,
+    "brier": 0.0002688197328347153,
+    "ece": 0.001097759074222034,
+    "recall_at_fpr_0.1%": 0.9991685912240185
+  },
+  "n_train": 374744,
+  "model_file": "model.ubj",
+  "sha256": {
+    "model.ubj": "f33514b498fb37fd6d6e97931dd61260ae66b1efaca55c17f67c5db54c52db01",
+    "preprocessor.json": "6ef0c8b252842316a08bf100fccf176e4dcdfd2d34e114cc06874cdf16ab72d4"
+  }
+}

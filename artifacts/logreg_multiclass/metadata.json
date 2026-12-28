@@ -1,0 +1,47 @@
+{
+  "kind": "logreg",
+  "task": "multiclass",
+  "classes": [
+    "Benign",
+    "DoS/DDoS",
+    "Port Scan",
+    "Web Attack"
+  ],
+  "threshold": 0.9258915819227695,
+  "calibration": {
+    "method": "platt",
+    "a": 0.7492805555973496,
+    "b": -0.7623218651121866
+  },
+  "protocol": "temporal",
+  "seed": 0,
+  "dataset_sha256": "896291c3f3492f01da62891d61df5f129b2ff4bcd96a52cc9bba2522b8a3f0b0",
+  "trained_at": "2026-12-23T22:33:00",
+  "params": {
+    "C": 1.0,
+    "max_iter": 300
+  },
+  "metrics": {
+    "n": 124553,
+    "positives": 10825,
+    "threshold": 0.9258915819227695,
+    "accuracy": 0.9970775493163553,
+    "precision": 0.979994493897403,
+    "recall": 0.9865127020785219,
+    "macro_f1": 0.9908209895411728,
+    "weighted_f1": 0.9970819300216271,
+    "roc_auc": 0.997120457010349,
+    "pr_auc": 0.9914992162606528,
+    "fpr": 0.001916854248733821,
+    "fnr": 0.01348729792147806,
+    "brier": 0.006191926260069444,
+    "ece": 0.007685906986565368,
+    "recall_at_fpr_0.1%": 0.9658198614318707
+  },
+  "n_train": 374744,
+  "model_file": "model.skops",
+  "sha256": {
+    "model.skops": "43cb34acc561a839113fa84ac7f23d7ff99ed07f90f24f03f8ba7da725c6c873",
+    "preprocessor.json": "6ef0c8b252842316a08bf100fccf176e4dcdfd2d34e114cc06874cdf16ab72d4"
+  }
+}
