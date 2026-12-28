@@ -1,0 +1,66 @@
+{
+  "dataset": "CIC-IDS2017, GeneratedLabelledFlows (TrafficLabelling)",
+  "publisher": "Canadian Institute for Cybersecurity, University of New Brunswick",
+  "official_page": "https://www.unb.ca/cic/datasets/ids-2017.html",
+  "citation": "I. Sharafaldin, A. H. Lashkari, A. A. Ghorbani. Toward Generating a New Intrusion Detection Dataset and Intrusion Traffic Characterization. ICISSP 2018.",
+  "checksum_source": "Reference hashes: configs/raw_manifest_cicids2017.json in github.com/eswar1602-web/GraphSentinel (third-party; not published by UNB)",
+  "files": {
+    "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv": {
+      "accepted_sha256": {
+        "1f779b4f0d78f9225554c4de53b5a2c07912b60dcd136ee4c5c1d0d2496b7cc4": "original"
+      },
+      "mirror": {
+        "repo": "https://github.com/zakaria-moussaoui/CS-ids-reseau",
+        "commit": "86efdcd8311debdf1dd5ce63abbcaf2221289cdf",
+        "path": "Dataset/Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv"
+      }
+    },
+    "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv": {
+      "accepted_sha256": {
+        "7e2ddaa80a5849ba629463296b6128436c161b4a32e8034bb5beae06b0c45e08": "original",
+        "31ada897c3a44149e9b15f2175d41c458cc676e72bbca8b6e4a24d261a07402d": "mirror copy with LF line endings; restoring CRLF reproduces the original hash"
+      },
+      "mirror": {
+        "repo": "https://github.com/zakaria-moussaoui/CS-ids-reseau",
+        "commit": "86efdcd8311debdf1dd5ce63abbcaf2221289cdf",
+        "path": "Dataset/Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+      }
+    },
+    "Friday-WorkingHours-Morning.pcap_ISCX.csv": {
+      "accepted_sha256": {
+        "c061cd98f39d8054aeaed6244a5129a20b3985983d0d022b860ae8aa07fe8d21": "original"
+      }
+    },
+    "Monday-WorkingHours.pcap_ISCX.csv": {
+      "accepted_sha256": {
+        "96f26aea87d513073769b48ce204c2921791149e1c6225f7db65a3fed7973820": "original"
+      }
+    },
+    "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv": {
+      "accepted_sha256": {
+        "d74238e054023c8bd4d8056650463cadb25c100fb0e26ebd4272c07b5c022c4b": "original"
+      }
+    },
+    "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv": {
+      "accepted_sha256": {
+        "e3deaff483d18b53b100a441dff9b8919416df8876b4edcc0f0d1e4bf48397d0": "original",
+        "97f2c1498b29199d1c9ae0c396155983c7ad200ac230e13b8c03c50a99bafadb": "mirror copy without 288,602 trailing blank rows; appending them reproduces the original hash"
+      },
+      "mirror": {
+        "repo": "https://github.com/WSU-AI-CyberSecurity/data",
+        "commit": "9cc6fd1479e5487d325eaeb5ba5b660a4ab8c3b9",
+        "path": "CICIDS2017-thursday.pcap_ISCX.csv"
+      }
+    },
+    "Tuesday-WorkingHours.pcap_ISCX.csv": {
+      "accepted_sha256": {
+        "ae9c88e10c41a8eb1ff454ae98bc513454925097d0b0b57180f94e79de445815": "original"
+      }
+    },
+    "Wednesday-workingHours.pcap_ISCX.csv": {
+      "accepted_sha256": {
+        "ed538e85b84181e8897dedb3d37d365982f44b27eccd67c477581a8b65f3d170": "original"
+      }
+    }
+  }
+}

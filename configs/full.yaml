@@ -1,0 +1,24 @@
+# Full study: all eight CIC-IDS2017 files, GPU recommended.
+window_seconds: 60          # CIC-IDS2017 afternoon timestamps only have minute resolution
+duplicate_digits: 2         # near-duplicate = identical after rounding to 2 significant figures
+seeds: [0, 1, 2]
+protocols: [random, temporal, unseen_dos_ddos, unseen_port_scan, unseen_web_attack, unseen_brute_force, unseen_botnet, unseen_infiltration]
+fractions: [0.6, 0.2, 0.2]
+purge_windows: 1
+
+logreg: {C: 1.0, max_iter: 300}
+random_forest: {n_estimators: 100, max_depth: 18, min_samples_leaf: 2}
+xgboost: {n_estimators: 300, max_depth: 7, learning_rate: 0.1, subsample: 0.8, colsample_bytree: 0.8, early_stopping_rounds: 25}
+mlp: {hidden: [128, 64], dropout: 0.2, lr: 0.002, weight_decay: 0.0001, batch_size: 4096, epochs: 25, patience: 5}
+gnn:
+  hidden: 128
+  layers: 2
+  heads: 4
+  dropout: 0.2
+  lr: 0.003
+  weight_decay: 0.0001
+  epochs: 60
+  patience: 5
+  windows_per_batch: 8
+  max_edges_per_window: 20000
+  fanout: 64                   # GraphSAGE: max sampled incident flows per node per layer (training only)
